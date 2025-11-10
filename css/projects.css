@@ -35,7 +35,7 @@ body {
 }
 
 .aktivni {
-    background-color: rgb(151, 174, 226);
+    background-color: rgb(189, 201, 230);
     color: rgb(84, 47, 186);
 }
 
@@ -112,7 +112,7 @@ body {
     flex-direction: column;
     align-items: stretch;
     width: 100%;
-    margin: 10px;
+    margin: 20px;
 }
 
 .zaglavlje {
@@ -126,6 +126,7 @@ body {
 .dugmad {
     gap: 10px;
     display: flex;
+    font-size: 15px;
 }
 
 .pretraga {

@@ -1,0 +1,126 @@
+html {
+    font-family: "Poppins", "Inter", sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 0;
+    color: #5f5e5e;
+}
+
+.navbar {
+    position: sticky;
+    /*ostaje uvijek otvoren navbar i kad se skrola*/
+    top: 0;
+    width: 100%;
+    height: 80px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+    margin-bottom: 2px;
+}
+
+/* Lijevi dio */
+.lijevi-dio {
+    display: flex;
+    align-items: center;
+    /* vertikalno centrirano */
+    gap: 10px;
+    /* razmak između strelice i naslova */
+}
+
+.lijevi-dio svg {
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.naslov {
+    font-size: 18px;
+    color: black;
+    margin: 0;
+    /* ukloniti defaultni margin p taga */
+}
+
+
+/* Središnji dio */
+.dugmad {
+    display: flex;
+    gap: 10px;
+}
+
+.dugme {
+    padding: 6px 12px;
+    font-size: 14px;
+    text-transform: uppercase;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background-color: #a9a9a9;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+}
+
+.dugme:hover {
+    background-color: #f0f0f0;
+}
+
+/* Desni dio */
+.desni-dio #spasi {
+    background-color: #28a745;
+    color: white;
+    padding: 6px 12px;
+    font-size: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: all 0.2s ease;
+    margin-right: 20px;
+}
+
+.desni-dio #spasi:hover {
+    background-color: #218838;
+}
+
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: white;
+    padding: 5px;
+}
+
+#naslov-sidebar {
+    color: black;
+}
+
+.lista-scena {
+    list-style-position: inside;
+    /*broj unutar pozadine */
+    padding-left: 15px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+.aktivni {
+    background-color: #E9EEFF;
+    color: black;
+    border-left: 5px solid #5B3FFF;
+    padding-left: 10px;
+}
+
+.element {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 5px;
+    padding-right: 5px;
+    font-size: 13px;
+    border-radius: 6px;
+}
+
+.linija {
+    border: 1px solid rgb(156, 151, 151);
+}
