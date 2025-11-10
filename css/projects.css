@@ -5,10 +5,24 @@ html {
     padding: 0;
 }
 
+body {
+    display: flex;
+    flex-direction: row;
+    color: #5f5e5e;
+    margin: 0;
+}
+
+
+/* Glavni sadržaj popunjava ostatak*/
+.glavni-sadrzaj {
+    flex: 1;
+}
+
+
 .naslov {
     color: rgb(84, 47, 186);
     margin-left: 20px;
-    font-size: 40px;
+    font-size: 30px;
 
 }
 
@@ -16,11 +30,12 @@ html {
     width: 250px;
     height: 100vh;
     padding: 10px;
+    flex-shrink: 0;
     background-color: #f8f9fb;
 }
 
 .aktivni {
-    background-color: rgb(125, 152, 210);
+    background-color: rgb(151, 174, 226);
     color: rgb(84, 47, 186);
 }
 
@@ -60,6 +75,7 @@ html {
     display: flex;
     align-items: center;
     height: fit-content;
+    gap: 6px;
 }
 
 .krug {
@@ -89,4 +105,171 @@ html {
 #member {
     font-size: 12px;
     color: #5f5e5e
+}
+
+.glavni-dio {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    margin: 10px;
+}
+
+.zaglavlje {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    color: black;
+}
+
+.dugmad {
+    gap: 10px;
+    display: flex;
+}
+
+.pretraga {
+    background-color: white;
+    border: 1px solid #333333;
+    margin: 5px;
+    border-radius: 5px;
+    vertical-align: middle;
+    line-height: 40px;
+    padding-top: 5px;
+    padding-left: 10px;
+    padding-bottom: 5px;
+    padding-right: 10px;
+
+}
+
+.novi-projekat {
+    background-color: #5B3FFF;
+    border: 1px solid #060a5e;
+    margin: 5px;
+    border-radius: 5px;
+    vertical-align: middle;
+    line-height: 40px;
+    padding: 5px;
+    color: white;
+}
+
+.novi-projekat:hover {
+    background-color: #2209b0;
+    cursor: pointer;
+}
+
+.grid {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(2, 1fr);
+    /*2 kolone*/
+    padding: 30px;
+}
+
+#zaglavlje-aktivne {
+    display: flex;
+    justify-content: space-between;
+}
+
+#dugme-aktivni {
+    margin: 5px;
+    border-radius: 25px;
+    vertical-align: middle;
+    line-height: 40px;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 3px;
+    padding-top: 3px;
+    background-color: rgb(151, 174, 226);
+    color: rgb(84, 47, 186);
+}
+
+.kartica {
+    background-color: #fff;
+    border-radius: 15px;
+    /*zaobljene ivice*/
+    padding: 30px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    /* sjena*/
+    transition: transform 0.2s;
+}
+
+.kartica:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    /* zadano u zadatku */
+    transform: translateY(-2px);
+    cursor: pointer;
+}
+
+.opis-kartica {
+    margin-top: auto;
+}
+
+.naslov-kartica {
+    font-size: 20px;
+    color: black;
+}
+
+
+#aktivna {
+    border: 1px solid #0044ff;
+
+}
+
+.dodatna {
+    border: 2px dashed #bbb;
+    background-color: #fafafa;
+    text-align: center;
+    color: #666;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+
+
+.dodatna:hover {
+    background-color: #f0f0ff;
+    border-color: #4f46e5;
+    color: #4f46e5;
+    cursor: pointer;
+}
+
+.plus {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.plus svg {
+    width: 50px;
+    height: 40px;
+    float: left;
+    margin-right: 10px;
+    vertical-align: middle;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+/* Responsivnost - 1 kolona na manjim ekranima */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+
+    .navBar {
+        width: 100%;
+        height: auto;
+    }
+
+    .glavni-sadrzaj {
+        width: 100%;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
 }
