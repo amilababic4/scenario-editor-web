@@ -1,0 +1,92 @@
+html {
+    font-family: "Poppins", "Inter", sans-serif;
+    background-color: #f5f6fa;
+    margin: 0;
+    padding: 0;
+}
+
+.naslov {
+    color: rgb(84, 47, 186);
+    margin-left: 20px;
+    font-size: 40px;
+
+}
+
+.navBar {
+    width: 250px;
+    height: 100vh;
+    padding: 10px;
+    background-color: #f8f9fb;
+}
+
+.aktivni {
+    background-color: rgb(125, 152, 210);
+    color: rgb(84, 47, 186);
+}
+
+.elementi_menija {
+    display: block;
+    line-height: 40px;
+    margin-bottom: 15px;
+    margin: 15px;
+    border-radius: 5px;
+}
+
+.meni svg {
+    width: 20px;
+    height: 20px;
+    float: left;
+    margin-right: 10px;
+    vertical-align: middle;
+    margin-left: 10px;
+    margin-top: 10px;
+}
+
+.elementi_menija:hover {
+    background-color: rgb(186, 189, 226);
+    color: rgb(84, 47, 186);
+    cursor: pointer;
+
+}
+
+.linija {
+    border: 1px solid;
+}
+
+.profil {
+    margin-top: 20px;
+    border-radius: 5px;
+    background-color: rgb(227, 226, 226);
+    display: flex;
+    align-items: center;
+    height: fit-content;
+}
+
+.krug {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    background-color: #333333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255, 255, 255, 0.838);
+    font-weight: bold;
+    margin-left: 5px;
+    font-size: larger;
+}
+
+.clan {
+    margin-left: 10px;
+    margin-bottom: 5px;
+}
+
+#ime {
+    font-size: 16px;
+    color: #333333;
+}
+
+#member {
+    font-size: 12px;
+    color: #5f5e5e
+}
