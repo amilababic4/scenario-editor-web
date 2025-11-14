@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="hr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postavke korisničkog računa</title>
+    <link rel="stylesheet" href="../css/user.css">
+</head>
+
+<body>
+    <main class="page-wrap">
+        <form class="card" action="#" method="post" novalidate>
+            <header class="card-header">
+                <h1>Postavke korisničkog računa</h1>
+                <hr class="accent-line">
+                <p class="subtitle"><i>Upravljajte vašim korisničkim računom, sigurnosnim postavkama i
+                        notifikacijama</i></p>
+            </header>
+
+            <!-- Account -->
+            <section class="panel panel-blue">
+                <h2 class="panel-title">Podaci o korisničkom računu</h2>
+
+                <div class="row">
+                    <label for="fullname">Ime i prezime</label>
+                    <input id="fullname" name="fullname" type="text" placeholder="Ivan Horvat" required>
+                </div>
+
+                <div class="row">
+                    <label for="email">Email adresa</label>
+                    <input id="email" name="email" type="email" placeholder="ivan@example.com" required>
+                </div>
+
+                <div class="row">
+                    <label for="items">Broj elemenata po stranici</label>
+                    <input id="items" name="items" type="number" min="1" max="100" step="1" placeholder="25" min="1"
+                        max="100" required>
+                </div>
+            </section>
+
+            <!-- Security -->
+            <section class="panel panel-pink">
+                <h2 class="panel-title">Sigurnosne postavke</h2>
+
+                <div class="row">
+                    <label for="password">Nova šifra</label>
+                    <input id="password" name="password" type="password" placeholder="Unesite novu šifru">
+                </div>
+
+                <div class="row checkbox-row">
+                    <label class="checkbox-label" for="2fa">
+                        <input id="2fa" name="2fa" type="checkbox">
+                        Omogući Two-Factor Authentication (2FA)
+                    </label>
+                </div>
+            </section>
+
+            <!-- Notifications -->
+            <section class="panel panel-green">
+                <h2 class="panel-title">Notifikacije</h2>
+
+                <div class="row">
+                    <label>Preferirani način komunikacije</label>
+                    <div class="radios">
+                        <label><input type="radio" name="contact" value="email" checked> Email</label>
+                        <label><input type="radio" name="contact" value="sms"> SMS (Text)</label>
+                        <label><input type="radio" name="contact" value="none"> None</label>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <label for="freq">Notification frequency</label>
+                    <select id="freq" name="freq">
+                        <option value="daily" selected>Daily</option>
+                        <option value="weekly">Weekly</option>
+                        <option value="monthly">Monthly</option>
+                        <option value="never">Never</option>
+                    </select>
+                </div>
+            </section>
+
+            <footer class="card-footer">
+                <button type="submit" class="save-btn">Spasi promjene</button>
+            </footer>
+        </form>
+    </main>
+</body>
+
+</html>
