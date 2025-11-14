@@ -6,7 +6,14 @@ html {
     color: #5f5e5e;
 }
 
+body {
+    margin: 0;
+}
+
 .navbar {
+    margin: 0;
+    padding-left: 0;
+    padding-right: 0;
     position: sticky;
     /*ostaje uvijek otvoren navbar i kad se skrola*/
     top: 0;
@@ -36,6 +43,7 @@ html {
     height: 30px;
     cursor: pointer;
     margin-left: 10px;
+    margin: 0;
 }
 
 .naslov {
@@ -79,7 +87,7 @@ html {
     cursor: pointer;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
     transition: all 0.2s ease;
-    margin-right: 20px;
+    margin-right: 30px;
 }
 
 .desni-dio #spasi:hover {
@@ -87,11 +95,17 @@ html {
 }
 
 .sidebar {
+    position: fixed;
+    top: 80px;
+    left: 0;
     width: 250px;
-    height: 100vh;
+    height: calc(100vh - 80px);
     background-color: white;
-    padding: 5px;
+    padding: 15px;
+    box-shadow: 2px 0 6px rgba(0, 0, 0, 0.05);
+    overflow-y: auto;
 }
+
 
 #naslov-sidebar {
     color: black;
@@ -100,7 +114,7 @@ html {
 .lista-scena {
     list-style-position: inside;
     /*broj unutar pozadine */
-    padding-left: 15px;
+    padding-left: 5px;
     margin-top: 5px;
     margin-bottom: 5px;
 }
@@ -109,18 +123,96 @@ html {
     background-color: #E9EEFF;
     color: black;
     border-left: 5px solid #5B3FFF;
-    padding-left: 10px;
+    border-radius: 6px;
 }
 
 .element {
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-left: 5px;
-    padding-right: 5px;
-    font-size: 13px;
+    padding: 10px 3px 10px 1px;
+    font-size: 11px;
     border-radius: 6px;
+    margin: 5px;
 }
 
 .linija {
     border: 1px solid rgb(156, 151, 151);
+}
+
+.prikaz {
+    display: flex;
+
+}
+
+.editor {
+    margin-left: 250px;
+    flex-grow: 1;
+    padding: 20px;
+}
+
+.scena {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+    /*sjena boxova*/
+    width: auto;
+    font-family: "Courier Prime", "Courier New", monospace;
+    margin: 35px 60px 35px 60px;
+    height: fit-content;
+    padding: 60px 20px 20px 20px;
+}
+
+
+.naslov-scene {
+    color: #D68A00;
+    margin-bottom: 40px;
+
+}
+
+.tekst-scene {
+    color: #323131;
+    margin-bottom: 1.5em;
+}
+
+.prvi {
+    text-indent: 50%;
+}
+
+
+@media (max-width: 749px) {
+    .sidebar {
+        position: static;
+        top: auto;
+        left: auto;
+        width: 100%;
+        height: auto;
+        box-shadow: none;
+        padding: 10px 15px;
+        display: block;
+    }
+
+    .editor {
+        margin-left: 0;
+        padding: 15px;
+    }
+
+    .prikaz {
+        flex-direction: column;
+    }
+
+    .dugmad {
+        flex-wrap: wrap;
+        /* dugmad u zaglavlju se prelamaju u dva reda */
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .navbar {
+        height: auto;
+        padding: 12px 16px;
+        align-items: flex-start;
+        row-gap: 8px;
+    }
+
+    .lijevi-dio svg {
+        margin-left: 0;
+    }
 }
