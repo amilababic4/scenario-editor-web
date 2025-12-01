@@ -1,3 +1,4 @@
+/* --- Osnovni stilovi --- */
 html {
     font-family: "Poppins", "Inter", sans-serif;
     background-color: #f5f6fa;
@@ -10,12 +11,9 @@ body {
     margin: 0;
 }
 
+/* --- Navbar --- */
 .navbar {
-    margin: 0;
-    padding-left: 0;
-    padding-right: 0;
     position: sticky;
-    /*ostaje uvijek otvoren navbar i kad se skrola*/
     top: 0;
     width: 100%;
     height: 80px;
@@ -33,26 +31,22 @@ body {
 .lijevi-dio {
     display: flex;
     align-items: center;
-    /* vertikalno centrirano */
     gap: 10px;
-    /* razmak između strelice i naslova */
 }
 
 .lijevi-dio svg {
     width: 30px;
     height: 30px;
     cursor: pointer;
-    margin-left: 10px;
     margin: 0;
+    margin-left: 15px;
 }
 
 .naslov {
     font-size: 18px;
     color: black;
     margin: 0;
-    /* ukloniti defaultni margin p taga */
 }
-
 
 /* Središnji dio */
 .dugmad {
@@ -94,6 +88,7 @@ body {
     background-color: #218838;
 }
 
+/* Sidebar */
 .sidebar {
     position: fixed;
     top: 80px;
@@ -106,17 +101,14 @@ body {
     overflow-y: auto;
 }
 
-
 #naslov-sidebar {
     color: black;
 }
 
 .lista-scena {
     list-style-position: inside;
-    /*broj unutar pozadine */
     padding-left: 5px;
-    margin-top: 5px;
-    margin-bottom: 5px;
+    margin: 5px 0;
 }
 
 .aktivni {
@@ -130,41 +122,76 @@ body {
     padding: 10px 3px 10px 1px;
     font-size: 11px;
     border-radius: 6px;
-    margin: 5px;
+    margin: 5px 0;
 }
 
 .linija {
     border: 1px solid rgb(156, 151, 151);
 }
 
+/* Prikaz editor + sidebar */
 .prikaz {
     display: flex;
-
 }
 
+/* Editor */
 .editor {
-    margin-left: 250px;
+    margin-left: 260px;
     flex-grow: 1;
     padding: 20px;
+    box-sizing: border-box;
 }
 
+
+#poruke {
+    margin: 8px 14px 14px 0;
+    margin-left: 50px;
+    padding: 8px;
+    background: #fff8c4;
+    border-left: 5px solid #e0c200;
+    min-height: 28px
+}
+
+#divEditor {
+    margin-left: 50px;
+    min-height: 350px;
+    border: 1px solid #ccc;
+    background: white;
+    padding: 20px;
+    border-radius: 6px;
+    white-space: pre-wrap;
+    margin-right: 18px;
+}
+
+
+#editorTeksta {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+    font-family: "Courier Prime", "Courier New", monospace;
+    min-height: 400px;
+    padding: 20px;
+    overflow-y: auto;
+    white-space: pre-wrap;
+    /* zadrži nove linije */
+    outline: none;
+    /* uklanja plavi okvir kada se fokusira */
+
+}
+
+/* Stil scena (ako ih koristiš unutar editora) */
 .scena {
     background-color: #fff;
     border-radius: 8px;
     box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
-    /*sjena boxova*/
-    width: auto;
     font-family: "Courier Prime", "Courier New", monospace;
-    margin: 35px 60px 35px 60px;
-    height: fit-content;
+    margin: 35px 60px;
     padding: 60px 20px 20px 20px;
 }
-
 
 .naslov-scene {
     color: #D68A00;
     margin-bottom: 40px;
-
 }
 
 .tekst-scene {
@@ -176,17 +203,14 @@ body {
     text-indent: 50%;
 }
 
-
+/* --- Responsive --- */
 @media (max-width: 749px) {
     .sidebar {
         position: static;
-        top: auto;
-        left: auto;
         width: 100%;
         height: auto;
         box-shadow: none;
         padding: 10px 15px;
-        display: block;
     }
 
     .editor {
@@ -200,7 +224,6 @@ body {
 
     .dugmad {
         flex-wrap: wrap;
-        /* dugmad u zaglavlju se prelamaju u dva reda */
         justify-content: center;
         gap: 8px;
     }
@@ -215,4 +238,11 @@ body {
     .lijevi-dio svg {
         margin-left: 0;
     }
+}
+
+#rezultati {
+    margin-left: 280px;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border-radius: 8px;
 }

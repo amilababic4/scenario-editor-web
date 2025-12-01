@@ -44,35 +44,59 @@
                 <li class="element">INT. ENGINE ROOM - NIGHT <br> (2/8)</li>
             </ol>
 
-
             <hr class="linija">
 
         </div>
 
         <div class="editor">
-            <div class="scena">
+            <!-- TOOLBAR (između navbar i editora) -->
+            <div id="editor-controls">
+                <button id="btnBrojRijeci" class="dugme" type="button">Prebroj riječi</button>
+                <button id="btnUloge" class="dugme" type="button">Prikaži uloge</button>
+                <button id="btnPogresne" class="dugme" type="button">Pogrešne uloge</button>
+                <button id="btnBold" class="dugme" type="button"><b>B</b></button>
+                <button id="btnItalic" class="dugme" type="button"><i>I</i></button>
+                <button id="btnUnderline" class="dugme" type="button"><u>U</u></button>
+                <button id="btnLinijeUloge" class="dugme" type="button">Broj linija uloge</button>
+                <button id="btnScenarijUloge" class="dugme" type="button">Prikaži scenarij uloge</button>
+                <button id="btnGrupisiUloge" class="dugme" type="button">Grupiraj uloge</button>
+            </div>
+
+
+            <!-- div za poruke ispis rezultata -->
+            <div id="poruke">
+            </div>
+
+            <!-- GLAVNI UREĐIVI EDITOR  -->
+            <div id="divEditor" class="editor-content" contenteditable="true">
+
+                INT. LUNAR SURFACE - DAY
+                JOHN
+                I'm not sure this is working.
+
+                MARY
+                It never works when we want it to.
+
+                (quietly)
+                MARY
+                I think something is wrong...
+                MARI
+
+                Some action text that is not a role nor bracket.
+            </div>
+
+            <!-- Originalna scena  -->
+            <div class="scena" aria-hidden="true" style="margin-top:18px;">
                 <h3 class="naslov-scene">EXT. LUNAR SURFACE - DAY</h3>
                 <p class="tekst-scene prvi">Somewhere between a tech startup waiting room and a malfunctioning wellness
-                    retreat.
-                    Two chairs bolted to
-                    the lunar surface.</p>
-                <p><i>A sad aloe vera plant floats in anti-gravity, spinning slowly like it's trying to leave the
-                        conversation.</i>
-                </p>
-                <p class="tekst-scene">Framed against the lunar horizon, the dome holds position — quiet, pressurised,
-                    alone.
-                    No wind. No sound.
-                    Earth hangs motionless in the black sky, like a screensaver no one turned off.
-                </p>
-
-                <p class="tekst-scene">
-                    <i>Aloe plant: still spinning.
-                        Both chairs: empty.</i>
-                </p>
-
+                    retreat. Two chairs bolted to the lunar surface.</p>
+                <p class="tekst-scene"><i>A sad aloe vera plant floats in anti-gravity.</i></p>
             </div>
 
         </div>
+
+        <script src="../js/EditorTeksta.js"></script>
+        <script src="../js/editor.js"></script>
 
 </body>
 
