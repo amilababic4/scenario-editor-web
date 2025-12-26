@@ -1,0 +1,21 @@
+{
+  "id": 1,
+  "title": "Test scenarij",
+  "content": [
+    {
+      "lineId": 1,
+      "nextLineId": 5,
+      "text": "Ovo je testni tekst koji namjerno ima vise od dvadeset rijeci da provjerimo da li se ispravno prelama u vise"
+    },
+    {
+      "lineId": 5,
+      "nextLineId": 3,
+      "text": "linija u scenariju"
+    },
+    {
+      "lineId": 3,
+      "nextLineId": null,
+      "text": "linija u scenariju"
+    }
+  ]
+}

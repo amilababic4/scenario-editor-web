@@ -1,0 +1,25 @@
+{
+  "name": "wt26p19730",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://projekti-etf-admin@bitbucket.org/projekti-etf/wt26p19730.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://bitbucket.org/projekti-etf/wt26p19730/issues"
+  },
+  "homepage": "https://bitbucket.org/projekti-etf/wt26p19730#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

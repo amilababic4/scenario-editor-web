@@ -1,0 +1,17 @@
+[
+    {
+        "scenarioId": 1,
+        "type": "line_update",
+        "lineId": 1,
+        "nextLineId": 5,
+        "content": "Ovo je testni tekst koji namjerno ima vise od dvadeset rijeci da provjerimo da li se ispravno prelama u vise",
+        "timestamp": 1766747409
+    },
+    {
+        "scenarioId": 1,
+        "type": "char_rename",
+        "oldName": "HAMLET",
+        "newName": "OFELIJA",
+        "timestamp": 1766747553
+    }
+]
