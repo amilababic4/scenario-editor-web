@@ -20,6 +20,7 @@
   },
   "homepage": "https://bitbucket.org/projekti-etf/wt26p19730#readme",
   "dependencies": {
+    "cors": "^2.8.5",
     "express": "^5.2.1"
   }
 }

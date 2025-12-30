@@ -1,17 +1,87 @@
 [
-    {
-        "scenarioId": 1,
-        "type": "line_update",
-        "lineId": 1,
-        "nextLineId": 5,
-        "content": "Ovo je testni tekst koji namjerno ima vise od dvadeset rijeci da provjerimo da li se ispravno prelama u vise",
-        "timestamp": 1766747409
-    },
-    {
-        "scenarioId": 1,
-        "type": "char_rename",
-        "oldName": "HAMLET",
-        "newName": "OFELIJA",
-        "timestamp": 1766747553
-    }
+  {
+    "scenarioId": 1,
+    "type": "line_update",
+    "lineId": 1,
+    "nextLineId": 5,
+    "content": "Ovo je testni tekst koji namjerno ima vise od dvadeset rijeci da provjerimo da li se ispravno prelama u vise",
+    "timestamp": 1766747409
+  },
+  {
+    "scenarioId": 1,
+    "type": "char_rename",
+    "oldName": "HAMLET",
+    "newName": "OFELIJA",
+    "timestamp": 1766747553
+  },
+  {
+    "scenarioId": 4,
+    "type": "line_update",
+    "lineId": 1,
+    "nextLineId": null,
+    "content": "proba",
+    "timestamp": 1766751403
+  },
+  {
+    "scenarioId": 4,
+    "type": "line_update",
+    "lineId": 1,
+    "nextLineId": null,
+    "content": "proba je to sad nova",
+    "timestamp": 1766751423
+  },
+  {
+    "scenarioId": 4,
+    "type": "line_update",
+    "lineId": 1,
+    "nextLineId": 3,
+    "content": "proba je to sad nova",
+    "timestamp": 1766751489
+  },
+  {
+    "scenarioId": 1,
+    "type": "line_update",
+    "lineId": 1,
+    "nextLineId": 7,
+    "content": "JOHN",
+    "timestamp": 1766752023
+  },
+  {
+    "scenarioId": 7,
+    "type": "line_update",
+    "lineId": 1,
+    "nextLineId": null,
+    "content": "AMILA molim te da je uloga",
+    "timestamp": 1766752594
+  },
+  {
+    "scenarioId": 6,
+    "type": "line_update",
+    "lineId": 1,
+    "nextLineId": null,
+    "content": "AMILA je uloga",
+    "timestamp": 1766754313
+  },
+  {
+    "scenarioId": 6,
+    "type": "char_rename",
+    "oldName": "AMILA",
+    "newName": "ALI",
+    "timestamp": 1766754397
+  },
+  {
+    "scenarioId": 6,
+    "type": "line_update",
+    "lineId": 1,
+    "nextLineId": 3,
+    "content": "ALI je uloga",
+    "timestamp": 1766754717
+  },
+  {
+    "scenarioId": 6,
+    "type": "char_rename",
+    "oldName": "DALILA",
+    "newName": "AMILA",
+    "timestamp": 1766754746
+  }
 ]

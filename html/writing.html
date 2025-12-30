@@ -27,6 +27,7 @@
             <button class="dugme">DIJALOG</button>
         </div>
 
+
         <div class="desni-dio">
             <button id="spasi">SPASI</button>
         </div>
@@ -63,6 +64,41 @@
             </div>
 
 
+
+
+            <hr>
+
+
+            <div style="display:flex; gap:10px; flex-wrap:wrap">
+
+                <input id="tScenarioTitle" placeholder="Naslov scenarija">
+
+                <input id="tScenarioId" placeholder="Scenario ID" value="1" type="number">
+
+                <input id="tLineId" placeholder="Line ID" value="1" type="number">
+
+                <input id="tUserId" placeholder="User ID" value="1" type="number">
+
+                <input id="tCharacter" placeholder="Ime lika (npr. JOHN)">
+
+                <input id="tNewCharacter" placeholder="Novo ime lika">
+
+            </div>
+
+            <div style="margin-top:10px">
+                <button id="btnCreate">Kreiraj scenarij</button>
+                <button id="btnLoad">Učitaj scenarij</button>
+                <button id="btnLockLine">Zaključaj liniju</button>
+                <button id="btnUpdateLine">Spasi liniju</button>
+                <button id="btnLockChar">Zaključaj lika</button>
+                <button id="btnRenameChar">Promijeni ime lika</button>
+            </div>
+
+            <hr>
+
+
+
+
             <!-- div za poruke ispis rezultata -->
             <div id="poruke">
             </div>
@@ -97,6 +133,9 @@
 
         <script src="../js/EditorTeksta.js"></script>
         <script src="../js/editor.js"></script>
+
+        <script src="../js/PoziviAjaxFetch.js"></script>
+
 
 </body>
 
