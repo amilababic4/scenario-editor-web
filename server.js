@@ -123,7 +123,7 @@ app.put('/api/scenarios/:scenarioId/lines/:lineId', (req, res) => {
 
     const lock = lineLocks[userId];
     if (!lock || lock.lineId !== lineId || lock.scenarioId !== scenarioId)
-        return res.status(409).json({ message: "Linija nije zakljucana!" });
+        return res.status(409).json({ message: "Linija je vec zakljucana!" });
 
     delete lineLocks[userId];
 
@@ -222,5 +222,6 @@ app.get('/api/scenarios/:scenarioId', (req, res) => {
 
 
 app.listen(3000, () => console.log("API radi na http://localhost:3000"));
+
 
 

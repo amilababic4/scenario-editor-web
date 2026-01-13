@@ -1,8 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
 
-    // ======================
     // OSNOVNI ELEMENTI
-    // ======================
     const div = document.getElementById("divEditor");
     const poruke = document.getElementById("poruke");
 
@@ -18,9 +16,8 @@ document.addEventListener("DOMContentLoaded", () => {
             typeof x === "object" ? JSON.stringify(x, null, 2) : x;
     }
 
-    // ======================
     // INICIJALIZACIJA EDITORA
-    // ======================
+
     let editor;
     try {
         editor = EditorTeksta(div);
@@ -30,9 +27,8 @@ document.addEventListener("DOMContentLoaded", () => {
         return;
     }
 
-    // ======================
-    // POMOĆ: reanaliza nakon AJAX učitavanja
-    // ======================
+    // reanaliza nakon AJAX učitavanja
+
     function reanalizirajEditor() {
         const txt = div.innerText;
         div.innerText = "";
@@ -96,9 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
         catch (e) { show(e.message); }
     };
 
-    // ======================
     // AJAX POLJA
-    // ======================
     const tScenarioId = document.getElementById("tScenarioId");
     const tLineId = document.getElementById("tLineId");
     const tUserId = document.getElementById("tUserId");
@@ -106,9 +100,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const tCharacter = document.getElementById("tCharacter");
     const tNewCharacter = document.getElementById("tNewCharacter");
 
-    // ======================
+
     // AJAX DUGMAD
-    // ======================
 
     function jeValidnoImeUloge(ime) {
         const trimmed = ime.trim();

@@ -1,18 +1,17 @@
-const PoziviAjax = (function () {
+const PoziviAjaxFetch = (function () {
 
-    const API = "http://localhost:3000/api";
+    const API = "/api";
 
     function handleResponse(res, callback) {
-        res.text().then(text => {
-            let data = null;
-            try {
-                data = text ? JSON.parse(text) : null;
-            } catch (e) {
-                data = null;
-            }
-            callback(res.status, data);
-        }).catch(() => callback(res.status, null));
+        if (res.json) {
+            res.json()
+                .then(data => callback(res.status, data))
+                .catch(() => callback(res.status, null));
+        } else {
+            callback(res.status, null);
+        }
     }
+
 
     function handleError(callback) {
         callback(0, { message: "Greška u komunikaciji sa serverom" });
@@ -20,9 +19,7 @@ const PoziviAjax = (function () {
 
     return {
 
-        // ======================
         // SCENARIJI
-        // ======================
 
         postScenario(title, callback) {
             fetch(`${API}/scenarios`, {
@@ -44,10 +41,7 @@ const PoziviAjax = (function () {
                 }))
                 .catch(() => handleError(callback));
         },
-
-        // ======================
         // LINIJE
-        // ======================
 
         lockLine(scenarioId, lineId, userId, callback) {
             fetch(`${API}/scenarios/${scenarioId}/lines/${lineId}/lock`, {
@@ -74,9 +68,7 @@ const PoziviAjax = (function () {
                 .catch(() => handleError(callback));
         },
 
-        // ======================
-        // ULOGE (CHARACTERS)
-        // ======================
+        // ULOGE 
 
         lockCharacter(scenarioId, characterName, userId, callback) {
             fetch(`${API}/scenarios/${scenarioId}/characters/lock`, {
@@ -104,10 +96,7 @@ const PoziviAjax = (function () {
                 .then(res => handleResponse(res, callback))
                 .catch(() => handleError(callback));
         },
-
-        // ======================
-        // DELTE (REALTIME)
-        // ======================
+        // DELTE 
 
         getDeltas(scenarioId, since, callback) {
             fetch(`${API}/scenarios/${scenarioId}/deltas?since=${since}`)
@@ -115,5 +104,8 @@ const PoziviAjax = (function () {
                 .catch(() => handleError(callback));
         }
     };
+
+
+
 
 })();

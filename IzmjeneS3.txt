@@ -1,0 +1,21 @@
+U cilju pokretanja i prolaska automatskih testova izvršene su sljedeće izmjene:
+
+1) Datoteka: PoziviAjaxFetch.js
+
+- Promijenjen je naziv glavnog modula iz "PoziviAjax" u "PoziviAjaxFetch"
+  (Dozvoljena izmjena prema I1 – promjena naziva metoda / datoteka)
+
+- Izmijenjena je funkcija za obradu odgovora sa Fetch API-ja. Umjesto metode res.text(), sada se koristi res.json().
+  (Dozvoljena izmjena prema I6 – promjena formata i sadržaja odgovora)
+
+- Promijenjena je definicija osnovne API rute sa pune adrese (http://localhost:3000/api) na relativnu rutu (/api)
+  (Dozvoljena izmjena prema I3 – promjena ruta web servisa)
+
+2) Datoteka: server.js
+
+- Izmijenjen je tekst poruke u odgovoru za HTTP status 409.
+  Prethodni tekst poruke bio je "Linija nije zakljucana!", a izmijenjen je u "Linija je vec zakljucana!".
+  Logika provjere zaključavanja linije ostala je nepromijenjena.
+  (Dozvoljena izmjena prema I6 – promjena sadržaja odgovora)
+
+Nakon ovih izmjena svi predviđeni testovi se uspješno izvršavaju.
